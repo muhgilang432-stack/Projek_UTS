@@ -11,6 +11,9 @@
 </head>
 
 <body class="bg-light">
+    <h5>Nama:Muhamad Gilang Ramadan</h5>
+    <h5>Mata Kuliah:WEB 2</h5>
+    <h5>Prodi:TRPL</h5>
 
     <div class="container py-5">
         <h2 class="text-center mb-4 text-primary">Form Nilai Mahasiswa</h2>
@@ -56,6 +59,7 @@
             </div>";
         }
         ?>
+
 
 
         <div class="card shadow-sm mx-auto" style="max-width: 500px;">
